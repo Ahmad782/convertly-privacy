@@ -29,7 +29,7 @@ hr { border:0; border-top:1px solid var(--line); margin:24px 0; }
 <main>
 <div class="brand"><span class="mark"><svg width="30" height="30" viewBox="30 30 48 48" aria-hidden="true"><path d="M69.4 38.6A21 21 0 1 0 69.4 69.4" fill="none" stroke="#6E4DFF" stroke-width="11.2" stroke-linecap="round"/><path d="M73.6 47 68 55.4 75 55.4 69.4 63.8" fill="none" stroke="#C6FF3D" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Convertly</div>
 <h1>Privacy Policy — Convertly</h1>
-<p><strong>Last updated: 28 September 2026</strong></p>
+<p><strong>Last updated: 8 December 2026</strong> (previous version: 28 September 2026)</p>
 <p>Convertly is made by Mikao. This policy explains what the app does and does not do with your information. It is written to be read, not to be survived.</p>
 <hr>
 <h2>The short version</h2>
@@ -38,6 +38,8 @@ hr { border:0; border-top:1px solid var(--line); margin:24px 0; }
 <h2>Your files</h2>
 <p>When you pick a file, Convertly reads it, does what you asked, and writes the result to your device. That is the whole cycle.</p>
 <ul><li>Files are <strong>never uploaded</strong> to us or to anyone else. We operate no server that receives them.</li><li>Convertly works with no network connection. You can put the phone in aeroplane mode and every tool still works.</li><li>We never see your files, their names, or their contents.</li><li>Temporary working copies are written to the app's private cache and deleted when the job finishes or fails.</li><li>Results are saved to a <code>Convertly</code> folder on your device and stay there until you move or delete them.</li></ul>
+<p><strong>Document scanner.</strong> The Scan tool uses Google's ML Kit document scanner, provided by Google Play services. The camera preview, edge detection and clean-up run on your device; the scans go straight back to Convertly and are not uploaded. Convertly itself does not ask for the camera permission; the scanner runs in Google Play services.</p>
+<p><strong>Your saved signature.</strong> If you use Sign PDF, the signature you draw is kept as an image in the app's private storage on your phone, so you do not have to draw it again. It is never uploaded. "Forget signature" in the tool deletes it, and so does uninstalling the app.</p>
 <p>Convertly requests <strong>no storage permission</strong>. It uses the Android photo picker and document picker, which hand the app only the specific files you chose.</p>
 <h2>Advertising</h2>
 <p>Convertly is free and shows ads through <strong>Google AdMob</strong>. This is where data collection actually happens, and it is worth being precise about it.</p>
@@ -47,17 +49,18 @@ hr { border:0; border-top:1px solid var(--line); margin:24px 0; }
 <ul><li>Google's policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li><li>Reset or delete your advertising ID: Android <strong>Settings → Privacy → Ads</strong></li></ul>
 <p><strong>Consent.</strong> In the EEA, the UK and Switzerland, Convertly shows Google's consent form before any personalised advertising. Your choice is remembered, and you can change it from <strong>Settings → Privacy</strong> inside the app.</p>
 <h2>Purchases</h2>
-<p>Convertly has no purchases and no subscriptions. Every tool is free; the ads pay for it.</p>
+<p>Convertly Pro is an optional one-time purchase that removes ads and lifts the free daily limits. Payment is handled entirely by <strong>Google Play</strong>: we never see your card or payment details. Google Play tells the app only whether this Google account owns Pro (with the order details needed to unlock it), and the app remembers that on your device. Google's handling of the payment is covered by the Google Play terms and <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
+<p>With Pro on, Convertly does not load ads at all.</p>
 <h2>Children</h2>
 <p>Convertly is not directed at children under 13 and we do not knowingly collect their data. If a child has used the app and you want the advertising ID reset, use the Android setting above; we hold nothing else to delete.</p>
 <h2>Analytics</h2>
-<p>Convertly includes <strong>no analytics SDK</strong>. We do not track which tools you use, how often you open the app, or what you convert.</p>
+<p>Convertly uses <strong>Google Analytics for Firebase</strong> to count app usage: which screens and tools are opened, how many files were picked (never their names or contents), when a job finishes, and whether the Pro screen was viewed or Pro was bought. It uses Firebase's app instance ID, not your name or account.</p>
 <h2>Crash reporting</h2>
-<p>Convertly includes <strong>no crash reporting SDK</strong>. Crashes are visible to us only through the anonymised, aggregated reports the Play Console produces for every app.</p>
+<p>Convertly uses <strong>Firebase Crashlytics</strong> to receive crash reports: the stack trace, device model, Android version and app version at the time of a crash. They contain no files or file names.</p>
 <h2>What we hold</h2>
-<p>Nothing. Convertly has no account system, no server, and no database of users. There is no personal data for us to retain, sell, hand over, or lose.</p>
+<p>Convertly has no account system and no server of its own, and we hold no database of users. The only data we see are the usage counts and crash reports described above, kept in Google Firebase, and Google Play's order records for Pro purchases. We never sell data.</p>
 <h2>Your rights</h2>
-<p>Because we hold no personal data about you, there is nothing for us to disclose, correct or delete on request. For the advertising data Google collects, use Google's own controls at <a href="https://myadcenter.google.com">https://myadcenter.google.com</a>.</p>
+<p>We hold no files, names or accounts of yours. To ask about or delete the analytics and crash data linked to your app installation, email us at the address below. For the advertising data Google collects, use Google's own controls at <a href="https://myadcenter.google.com">https://myadcenter.google.com</a>.</p>
 <h2>Changes</h2>
 <p>If this policy changes materially, the date at the top changes and the new version appears at this URL before the release it applies to.</p>
 <h2>Contact</h2>
